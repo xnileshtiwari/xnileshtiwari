@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="108" viewBox="0 0 380 108"><title>TRANSFORMERS — LLMs from first principles</title>
+ <path fill="#151516" d="M0 0H380V108H0Z"/>
+ <path fill="#fa4225" d="M0 0h65L0 108Z"/>
+ <g fill="#0c0c0d"><path d="M3 0h6L0 15V5Z"/><path d="M16 0h4L0 33v-7Z"/></g>
+ <g fill="#fff3db" font-family="Arial, Liberation Sans, sans-serif">
+ <text font-size="19" font-weight="bold" x="9" y="47" fill="#181616" transform="rotate(-10,9,47)">02</text>
+ <g transform="translate(65 51) skewX(-12)"><text font-size="30" font-weight="1000" letter-spacing="-1.3" stroke="#fff3db" stroke-width="1" textLength="235" lengthAdjust="spacingAndGlyphs">TRANSFORMERS</text></g>
+ <text font-size="21" x="60" y="82" fill="#ccc4b8">LLMs from first principles</text></g>
+ <path d="M339 43l19-19m-17 0h17v17" fill="none" stroke="#fa4928" stroke-width="4"/>
+ </svg>
