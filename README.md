@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./track/poster.svg"><img src="./track/redline.svg" width="100%" alt="I build, therefore I am. — Nilesh. A sheet of paper folds into a car. A red scan turns it into a silver hypercar, which speeds away before the quote appears."></picture><br>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./track/poster.svg"><img src="./track/redline.svg" width="100%" alt="I build, therefore I am. A sheet of paper folds into a car. A red scan turns it into a silver hypercar, which speeds away before the quote appears."></picture><br>
   <a href="https://github.com/xnileshtiwari/xnileshtiwari/blob/main/track/lap.py"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./track/grid.svg"><img src="./track/lap.svg" width="100%" alt="Two cars chase through my GitHub activity. One more commit. Open the animation source."></picture></a>
 </p>
 
